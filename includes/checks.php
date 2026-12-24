@@ -164,10 +164,10 @@ function dpshs_check_unused() {
 			++$inactive;
 		}
 	}
-	$themes   = wp_get_themes();
-	$active   = wp_get_theme();
-	$parent   = $active->parent();
-	$keep     = array( $active->get_stylesheet() );
+	$themes = wp_get_themes();
+	$active = wp_get_theme();
+	$parent = $active->parent();
+	$keep   = array( $active->get_stylesheet() );
 	if ( $parent ) {
 		$keep[] = $parent->get_stylesheet();
 	}
@@ -483,7 +483,7 @@ function dpshs_check_checksums() {
 		),
 		'https://api.wordpress.org/core/checksums/1.0/'
 	);
-	$res = wp_remote_get( $url, array( 'timeout' => 15 ) );
+	$res    = wp_remote_get( $url, array( 'timeout' => 15 ) );
 	if ( is_wp_error( $res ) || 200 !== (int) wp_remote_retrieve_response_code( $res ) ) {
 		return dpshs_result( 'checksums', 'info', $title, __( 'The official checksum list could not be downloaded, so core files were not compared.', 'speedwright-security-scanner' ) );
 	}
