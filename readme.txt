@@ -8,7 +8,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free, read-only WordPress security scanner. 24 checks, a 0-100 score and plain-language fixes. Only one external request: official WordPress core checksums.
+Free, read-only WordPress security scanner: 24 checks, a 0-100 score and plain-language fixes.
 
 == Description ==
 
