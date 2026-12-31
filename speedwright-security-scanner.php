@@ -3,7 +3,7 @@
  * Plugin Name:       Speedwright Security Scanner
  * Plugin URI:        https://itsdarshanpatel.com/portfolio/
  * Description:       Free, read-only security hardening scanner for WordPress. Checks 24 common weak spots and gives a score with plain-language fixes. Scan results never leave your site.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Darshan Patel
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DPSHS_VERSION', '1.0.0' );
+define( 'DPSHS_VERSION', '1.0.1' );
 define( 'DPSHS_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/framework.php';
